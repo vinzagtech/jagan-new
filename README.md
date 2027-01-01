@@ -8,7 +8,7 @@ Opening `index.html` directly shows still pictures only, because browsers block 
 
 ## Publish
 The site is made for Vercel: it needs no build step, and `.vercelignore` keeps `src` and `tools` off the live site.
-If the address is not `jaganlal-anju.vercel.app`, change it in the 3 places near the top of `index.html` (used for the WhatsApp preview).
+If the address is not `jagan-anju.vercel.app`, change it in the 3 places near the top of `index.html` (used for the WhatsApp preview).
 
 ## Change things
 | What | Where |
