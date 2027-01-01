@@ -1,4 +1,4 @@
-# Jaganlal & Anju: 3D wedding invitation
+# Jagan & Anju: 3D wedding invitation
 
 A 3D website in the theme of the invitation video (temple doors, Lord Venkateswara and the gold thaali, groom, bride, tying the thaali, garland at the venue, reception, save the date, lotus pond, wishes).
 
@@ -7,8 +7,8 @@ Double-click **Open preview.bat** (needs Node.js). It opens http://localhost:417
 Opening `index.html` directly shows still pictures only, because browsers block 3D files opened straight from a folder.
 
 ## Publish
-Upload these: `index.html`, `style.css`, `app.js`, `stage.js`, `og.jpg` and the whole `assets` folder.
-If the address is not `grandlia.pages.dev/wedding/jaganlal-anju/`, change it in the 3 places near the top of `index.html` (used for the WhatsApp preview).
+The site is made for Vercel: it needs no build step, and `.vercelignore` keeps `src` and `tools` off the live site.
+If the address is not `jaganlal-anju.vercel.app`, change it in the 3 places near the top of `index.html` (used for the WhatsApp preview).
 
 ## Change things
 | What | Where |

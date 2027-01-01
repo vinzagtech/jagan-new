@@ -7,6 +7,7 @@
   --vh:100vh;--full:100vh;--f:min(calc(var(--vh)/1920),calc(100vw/960));--lift:0px;--ml:"Noto Sans Malayalam","Malayalam MN","Malayalam Sangam MN","Nirmala UI",Kartika,sans-serif;color-scheme:dark}
 @supports(height:100svh){:root{--vh:100svh;--full:100lvh}}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html{overflow-x:hidden;overflow-x:clip;background:var(--night);-webkit-text-size-adjust:100%}
 body{margin:0;overflow-x:hidden;overflow-x:clip;font-family:Body,Georgia,serif;font-weight:700;font-size:19px;line-height:1.4;color:var(--cream);text-align:center;-webkit-font-smoothing:antialiased}
 html.covered,html.covered body{overflow:hidden;height:100%}
@@ -59,11 +60,9 @@ p,h1,h2,h3{margin:0;font-weight:inherit}button{font:inherit;color:inherit}img{di
 .music svg{display:block;width:100%;height:100%;fill:none;stroke:#ffe3a1;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.music path:first-child{fill:#ffe3a1}.music .wv{display:none}.music.on .wv{display:inline}.music.on .off{display:none}
 
 /* the pages over the lotus pond */
-.page{position:relative;width:min(92vw,760px);margin:0 auto;padding:max(84px,12vh) 0}#family{min-height:var(--vh);display:flex;flex-direction:column;justify-content:center}
+.page{position:relative;width:min(92vw,760px);margin:0 auto;padding:max(84px,12vh) 0}#wishes{min-height:var(--vh)}
 .page .g{position:relative;font-size:calc(30px*var(--gs,2));padding:.15em 0 .3em;text-shadow:0 2px 6px rgba(0,16,14,.8)}.page .g.drawn{min-height:1.4em}
 .card{padding:26px 22px 28px;border:1.5px solid var(--line);border-radius:22px;background-color:rgba(2,26,24,.8);box-shadow:0 18px 40px rgba(0,14,12,.45)}
-.two{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:14px}.two .card{display:flex;flex-direction:column;align-items:center}
-.card h3{color:var(--gold);font-size:22px}.who{font-size:26px;line-height:1.22;margin:8px 0 6px}.two .btn{margin-top:auto}.two .who+p{margin-bottom:18px;color:#e8efdc;max-width:17em}
 .folk{margin:34px auto 0;font-size:22px;max-width:18em;text-shadow:0 1px 6px #011a17}.folk span{display:block;color:var(--gold);font-size:20px}
 .lead{font-size:21px;text-shadow:0 1px 6px #011a17}.page .btn{font-size:19px}
 form{margin:26px auto 0;max-width:480px;text-align:left}label{display:block;color:var(--gold);font-size:20px;margin-bottom:16px}
